@@ -13,12 +13,86 @@
   <div class="wrap">
     <p class="research-intro">We integrate the power of data-driven design and optimization, bringing a new level of intelligence to the creative process. By harnessing the vast capabilities of artificial intelligence, we can explore design spaces that were previously unimaginable.</p>
 
+    <article class="topic" id="quadruped-robot">
+      <div class="topic-media duo">
+        <figure class="media"><img loading="lazy" src="assets/img/research/quadruped-robot.jpg" alt="최적 다리 형상으로 제작한 4족 로봇 시제품"></figure>
+        <figure class="media"><img loading="lazy" src="assets/img/research/quadruped-codesign.jpg" alt="다리 형상 탐색과 보행 정책 학습 연계 구조"></figure>
+      </div>
+      <div>
+        <span class="tag">New</span>
+        <h2>4족 로봇 다리·보행 공동 설계</h2>
+        <p class="en">Co-design of leg morphology and locomotion control for quadruped robots</p>
+        <p>작업 목표에 맞춰 4족 로봇의 다리 형상과 보행 제어를 동시에 최적화합니다. 다리 길이에 따라 달라지는 보폭과 관절 동력을 고려해 목표 작업의 수행 성능과 에너지 효율을 함께 평가하며, 다리 형상 탐색과 강화학습 기반 보행 정책 학습을 연계합니다.</p>
+        <ul class="result-list">
+          <li>유사 형상의 보행 정책을 재사용해 보행 학습 반복 수 약 <b>73% 감소</b></li>
+          <li>최적 다리 형상으로 4족 로봇 시제품을 제작하고 계획·실측 발끝 궤적과 관절 토크로 검증</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="topic" id="soft-gripper">
+      <div class="topic-media duo">
+        <figure class="media"><video autoplay muted loop playsinline preload="metadata" poster="assets/video/soft-gripper.jpg" src="assets/video/soft-gripper.mp4" aria-label="공압 소프트 그리퍼 물컵 파지 시연"></video></figure>
+        <figure class="media"><img loading="lazy" src="assets/img/research/soft-gripper-method.jpg" alt="공압 소프트 그리퍼 공기실 설계 절차"></figure>
+      </div>
+      <div>
+        <span class="tag">New</span>
+        <h2>공압 소프트 그리퍼 설계</h2>
+        <p class="en">Design optimization of pneumatic soft grippers</p>
+        <p>B-스플라인 제어점으로 공압 그리퍼 내부 공기실의 곡선 형상을 표현하고, 접촉 해석과 베이지안 최적화를 연계해 손가락 굽힘과 접촉력이 큰 형상을 탐색합니다.</p>
+        <ul class="result-list">
+          <li>30–70 kPa의 5개 압력 조건 모두에서 비교 설계보다 큰 손가락 힘</li>
+          <li>곡선형 공기실 시제품으로 물컵 파지·이송 시연</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="topic" id="grasp-pad">
+      <div class="topic-media duo">
+        <figure class="media"><img loading="lazy" src="assets/img/research/grasp-pad.jpg" alt="물체 스캔부터 배치 시뮬레이션까지의 패드 설계 절차"></figure>
+        <figure class="media"><video autoplay muted loop playsinline preload="metadata" poster="assets/video/grasp-pad-sim.jpg" src="assets/video/grasp-pad-sim.mp4" aria-label="선반 배치 시뮬레이션: 평판 턱과 자국 패드 비교"></video></figure>
+      </div>
+      <div>
+        <span class="tag">New</span>
+        <h2>안착 자세 기반 그리퍼 패드 설계</h2>
+        <p class="en">Grasp-pad design based on object resting poses</p>
+        <p>물체가 서거나 눕거나 뒤집혀 놓이는 안착 자세와 빈도를 분석하고, 상자·선반 등 목표 배치 자세까지 고려해 파지 위치와 패드 형상을 설계합니다. 최종 파지 위치·패드는 물리 시뮬레이션(MuJoCo)으로 평가합니다.</p>
+        <ul class="result-list">
+          <li>세 물체의 상자 배치 시뮬레이션 <b>920/920 성공</b></li>
+          <li>안착 자세별 자국 패드로 배치 성공 확률 향상: 선반 0.349 → 0.959, 트레이 0.159 → 0.728</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="topic" id="battery-cover">
+      <div class="topic-media duo">
+        <figure class="media"><img loading="lazy" src="assets/img/research/battery-cover.jpg" alt="충격을 받으면 눌리고 가열되면 열리는 단위 셀"></figure>
+        <figure class="media"><img loading="lazy" src="assets/img/research/battery-cover-thermal.jpg" alt="가열 전부터 완전 개방까지의 열화상"></figure>
+      </div>
+      <div>
+        <span class="tag">New</span>
+        <h2>열·충격 감지 배터리 커버</h2>
+        <p class="en">Scale-like battery cover for impact protection, thermal venting and sensing</p>
+        <p>연결된 비늘형 셀이 외부 충격 하중을 분산하고, 내부 발열로 액체금속이 녹으면 셀이 열려 통풍로를 확보합니다. 마찰전기 전압과 액체금속 저항 신호로 압력·온도를 추정해 충격과 과열을 감지합니다.</p>
+        <ul class="result-list">
+          <li>낙구 시험에서 단위 질량당 흡수 충격량 <b>44.8% 증가</b></li>
+          <li>모사 가열 시험에서 통풍구 개방 확인, 소형 모빌리티 배터리 보호·감지·수동 환기에 적용</li>
+        </ul>
+      </div>
+    </article>
+
     <article class="topic" id="acoustic-metamaterial">
-      <figure class="topic-media media" style="margin:0"><img loading="lazy" src="assets/img/research/acoustic-metamaterial.jpg" alt="광대역 음향 메타소재 역설계 시스템"></figure>
+      <div class="topic-media duo">
+        <figure class="media"><img loading="lazy" src="assets/img/research/acoustic-metamaterial.jpg" alt="광대역 음향 메타소재 역설계 시스템"></figure>
+        <figure class="media"><img loading="lazy" src="assets/img/research/acoustic-ga.jpg" alt="잠재공간 유전 알고리즘 최적화로 차음 대역폭 75% 확대"></figure>
+      </div>
       <div>
         <h2>광대역 음향 메타소재 역설계 시스템</h2>
         <p class="en">Inverse design framework for broadband acoustic metamaterials</p>
         <p>기존의 음향 소재 설계 방법이 갖는 한계를 극복하기 위해 AI 기반의 새로운 설계 시스템을 개발합니다. 이 기술은 원하는 음향 특성을 가진 복잡한 구조를 자동으로 생성할 수 있으며, 기존 방법보다 훨씬 넓은 주파수 대역에서 뛰어난 차음 효과를 실현합니다. 특히 여러 주파수에서 동시에 최적의 성능을 발휘하는 혁신적인 음향 솔루션을 구현합니다.</p>
+        <ul class="result-list">
+          <li>변분 오토인코더 잠재공간에서 유전 알고리즘으로 공동 형상을 탐색해, 학습 데이터 최우수 후보 대비 차음 대역폭 <b>75% 확대</b>(수치해석)</li>
+        </ul>
         <div class="topic-links">
           <a class="chip" href="https://www.sciencedirect.com/science/article/pii/S0952197625007353" target="_blank" rel="noopener">Eng. Appl. Artif. Intell. 2025</a>
           <a class="chip" href="https://www.sciencedirect.com/science/article/pii/S095219762400753X" target="_blank" rel="noopener">Eng. Appl. Artif. Intell. 2024</a>

@@ -11,12 +11,147 @@
 
 <main>
   <div class="wrap">
-    <p class="research-intro">The future of manufacturing is smart manufacturing, and our lab is at the forefront of this revolution. Automation, monitoring, control, and anomaly detection are key pillars of our research.</p>
+    <p class="research-intro">The future of manufacturing is smart manufacturing, and our lab is at the forefront of this revolution. Automation, monitoring, control, and anomaly detection are key pillars of our research.<br><span style="font-size:1rem">생산 현장의 용접·이송을 자동화하고, 제품 품질과 공정 상태를 AI로 판별하는 자율제조 기술을 개발합니다.</span></p>
+
+    <nav class="subnav" aria-label="이 페이지 목차">
+      <a href="#production">생산 Production</a>
+      <a href="#inspection">검사 Inspection</a>
+      <a href="#nanofabrication">나노제조 Nanofabrication</a>
+    </nav>
+
+    <h2 class="group-title" id="production"><span>생산</span> Production — 생산 공정에 적용하는 용접·이송 로봇</h2>
+
+    <article class="topic" id="weld-seam-tracking">
+      <div class="topic-media duo">
+        <figure class="media"><video autoplay muted loop playsinline preload="metadata" poster="assets/video/weaving-probe.jpg" src="assets/video/weaving-probe.mp4" aria-label="ArUco·IMU 프로브를 장착한 위빙 용접 시험"></video></figure>
+        <figure class="media"><img loading="lazy" src="assets/img/research/weaving-trajectory.jpg" alt="로봇 기준 궤적, 카메라 단독, IMU·ArUco 융합 위빙 궤적 비교"></figure>
+      </div>
+      <div>
+        <span class="tag">New</span>
+        <h3>용접선 추적과 위빙 계측</h3>
+        <p class="en">Laser-vision weld seam tracking and weaving-motion measurement for imitation learning</p>
+        <p>레이저 라인을 투사하고 카메라 영상에서 용접 홈 중심을 추출해 용접선을 추적합니다. 또한 숙련자의 mm 단위 위빙 동작을 기록하기 위해 다면체 ArUco 마커와 IMU를 결합한 모방학습용 프로브를 개발했습니다.</p>
+        <ul class="result-list">
+          <li>폭 4 mm·1 Hz 위빙 시험에서 카메라 위치와 IMU 가속도 융합으로 궤적 재구성</li>
+          <li>90° 용접 예시 폭 방향 RMSE 0.270 → <b>0.130 mm</b>, 4개 자세에서 오차 34–48% 감소(카메라 단독 대비)</li>
+        </ul>
+        <div class="topic-links"><a class="chip" href="assets/video/seam-tracking.mp4" target="_blank" rel="noopener">▶ 레이저 용접선 추적 영상</a></div>
+      </div>
+    </article>
+
+    <article class="topic" id="multipass-welding">
+      <div class="topic-media duo">
+        <figure class="media"><img loading="lazy" src="assets/img/research/multipass-scan.jpg" alt="실측 스캔으로 복원한 용접 홈"></figure>
+        <figure class="media"><img loading="lazy" src="assets/img/research/multipass-path.jpg" alt="실측 홈에 13층 36패스를 배치한 사례"></figure>
+      </div>
+      <div>
+        <span class="tag">New</span>
+        <h3>다층 용접 경로 설계</h3>
+        <p class="en">Scan-based multi-pass welding path planning for thick-walled pipes</p>
+        <p>단일 패스로 채우기 어려운 후육 배관 용접 홈을 3D 레이저로 스캔하고 단면으로 분할해 홈의 경계·폭·깊이·면적을 산출합니다. 표면장력 등을 고려한 비드 형상 모델로 층별 패스 수와 토치 조준점을 계산해, 작업자 경험에 의존하던 패스 위치·순서 결정을 자동화합니다.</p>
+        <ul class="result-list">
+          <li>실측 홈 단면에 <b>13층·36패스</b>를 배치하고 단면 충전량 예측</li>
+          <li>실제 다층 용접 시험으로 비드 형상과 적층 경로 검증 진행 중</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="topic" id="robot-automation">
+      <div class="topic-media duo">
+        <figure class="media"><img loading="lazy" src="assets/img/research/heavy-robot.jpg" alt="제작한 고중량물 이송 로봇 시제품"></figure>
+        <figure class="media"><img loading="lazy" src="assets/img/research/robot-automation.jpg" alt="고중량 페이로드 로봇 기구 설계"></figure>
+      </div>
+      <div>
+        <h3>고중량물 이송 로봇</h3>
+        <p class="en">Foldable heavy-payload transfer robot with vision-based picking</p>
+        <p>좁은 공간에 설치·보관할 수 있는 접이식 고하중 이송 로봇입니다. 약 45 kg 하중과 1.5 m 이상의 작업 반경을 목표로 파지·인양·수평 이동 기구를 설계·제작했습니다. 외부 카메라로 물체의 대략적인 위치를 찾고, 그리퍼 카메라로 근거리 위치를 확인해 파지 자세를 보정합니다.</p>
+        <ul class="result-list">
+          <li>위치 인식 → 파지 → 충돌 회피 이송·적재 → 복귀까지 자동화</li>
+          <li>시제품으로 적재와 복귀 동작 시연</li>
+        </ul>
+        <div class="topic-links"><a class="chip" href="https://www.youtube.com/watch?v=hMyzzMDLK8o" target="_blank" rel="noopener">▶ Video</a></div>
+      </div>
+    </article>
+
+    <h2 class="group-title" id="inspection"><span>검사</span> Inspection — 제품 품질 검사와 작업 상태·물성 판별</h2>
+
+    <article class="topic" id="casting-inspection">
+      <div class="topic-media duo">
+        <figure class="media"><img loading="lazy" src="assets/img/research/casting-inspection.jpg" alt="주조품 영상과 결함 의심 영역"></figure>
+        <figure class="media"><img loading="lazy" src="assets/img/research/casting-pipeline.jpg" alt="경량 분류기를 통과한 불량 후보만 상세 위치 검사"></figure>
+      </div>
+      <div>
+        <span class="tag">New</span>
+        <h3>주조품 표면 결함 검사</h3>
+        <p class="en">Lightweight casting-defect classification and localization on edge devices</p>
+        <p>경량 분류기로 정상 제품과 불량 의심 제품을 먼저 선별하고, 불량 후보에만 이상 점수 지도를 생성해 결함 의심 위치를 표시합니다. 정상 제품이 대부분인 현장에서 평균 추론 비용을 줄입니다.</p>
+        <ul class="result-list">
+          <li>정상 108장·결함 82장 검증에서 분류 AUROC <b>0.993</b>, 픽셀 AUROC 0.964</li>
+          <li>Raspberry Pi급 소형 장치에서 분류·결함 위치 추론 검증</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="topic text-only" id="label-inspection">
+      <div>
+        <span class="tag">New</span>
+        <h3>자동차 조립 라벨 누락 검사</h3>
+        <p class="en">One-shot label-omission inspection on an automotive assembly line</p>
+        <p>차종별 정상 기준 사진 한 장과 관심 영역 하나만으로 조립 라인 영상에서 라벨 부착 여부를 판별합니다. 영상 특징점으로 위치를 맞춘 뒤 정상 참조와 유사도를 비교하며, 범용 Core i5급 CPU에서 동작합니다.</p>
+        <ul class="result-list">
+          <li>동일 차종 142대 조립 영상 평가에서 실제 라벨 누락 <b>5건 모두 검출</b>, 기준 사진 갱신 후 정상 라벨 오경보율 0%</li>
+          <li>차량 이동 중 사람이 있는 경우도 구분</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="topic" id="tool-wear">
+      <div class="topic-media duo">
+        <figure class="media"><img loading="lazy" src="assets/img/research/tool-wear.jpg" alt="가공 조건에 따른 진동 신호 차이"></figure>
+        <figure class="media"><img loading="lazy" src="assets/img/research/tool-wear-2.jpg" alt="가공 조건에 따른 음향방출 신호 차이"></figure>
+      </div>
+      <div>
+        <span class="tag">New</span>
+        <h3>밀링 공구 마모 감지</h3>
+        <p class="en">Condition-normalized tool-wear detection in milling</p>
+        <p>공구·재료·가공 조건에 따라 달라지는 진동과 음향방출 신호를, 같은 조건의 새 공구에서 추정한 정상 변동 폭으로 보정한 뒤 통합해 여러 공구의 마모 점수를 비교합니다.</p>
+        <ul class="result-list">
+          <li>NASA 밀링 112회 시험에서 마모 검출 PR-AUC 0.141 → <b>0.739</b>(가공 조건별 보정·결합)</li>
+          <li>한국생산기술연구원 협력 현장 데이터에서 적용 가능성 검토</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="topic" id="welding-automation">
+      <figure class="topic-media media" style="margin:0"><img loading="lazy" src="assets/img/research/welding-automation.jpg" alt="딥러닝 기반 용접 자동화"></figure>
+      <div>
+        <h3>딥러닝 기반 용접 자동화</h3>
+        <p class="en">Deep learning-based welding automation</p>
+        <p>비지도 학습 기반 이상 영역 및 판별 알고리즘은 라벨 효율적인 비전 시스템 기반 검출 방식입니다. 이상 탐지 모델과 대조 학습, 클러스터링을 결합하여 라벨링 없이 불량 영역에 대한 추론부터 불량 분류까지 수행합니다. 데이터 수집 부담과 라벨링을 위한 자원 소모를 줄이며, 실시간 추론이 가능한 수준으로 현장 적용성이 높습니다.</p>
+        <div class="topic-links">
+          <a class="chip" href="https://link.springer.com/article/10.1007/s00170-025-16762-7" target="_blank" rel="noopener">Int. J. Adv. Manuf. Technol. 2025</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="topic" id="laundry-ai">
+      <figure class="topic-media media" style="margin:0"><img loading="lazy" src="assets/img/research/laundry-ai.jpg" alt="AI 포질 감지 모델"></figure>
+      <div>
+        <h3>세탁물 종류·무게 판별 (AI 포질 감지)</h3>
+        <p class="en">Fabric type &amp; load classification from washing-machine signals</p>
+        <p>세탁 초기의 모터 신호 변화량을 입력으로 세탁물의 포량(무게)과 포질(종류)을 판별해 세탁 코스·운전 조건 선택에 활용합니다. 12개 회전 패턴을 종합해 옷감 3종 × 무게 3단계를 구분하며, 드럼(F/L)·통돌이(T/L)와 건포·습포·이불 조건별 경량 모델을 개발했습니다.</p>
+        <ul class="result-list">
+          <li>통돌이 건포 시험 1,648사이클에서 9개 조합 판별 정확도 <b>96.06%</b> (모델 파라미터 3,546개)</li>
+        </ul>
+      </div>
+    </article>
+
+    <h2 class="group-title" id="nanofabrication"><span>나노제조</span> Nanofabrication — 스마트 전기방사와 하이브리드 3D 프린팅</h2>
 
     <article class="topic" id="smart-electrospinning">
       <figure class="topic-media media" style="margin:0"><img loading="lazy" src="assets/img/research/smart-electrospinning.jpg" alt="AI 기반 스마트 나노제조 모니터링 및 적응형 제어 시스템"></figure>
       <div>
-        <h2>AI 기반 스마트 나노제조 모니터링 및 적응형 제어 시스템</h2>
+        <h3>AI 기반 스마트 나노제조 모니터링 및 적응형 제어 시스템</h3>
         <p class="en">AI-powered monitoring and adaptive control for intelligent nanofabrication</p>
         <p>스마트 전기방사 기술은 나노섬유 제조 공정을 실시간으로 감시하고 스스로 조절하며 최적화하는 시스템입니다. AI가 공정을 분석하고 제어함으로써 제조 안정성을 높이고 균일한 품질을 보장하며, 사람의 개입 없이도 자동으로 운영됩니다. 이를 통해 환경 변화에 즉시 반응하고 초정밀 나노소재를 생산할 수 있는 차세대 자율 제조 시스템을 구현합니다.</p>
         <div class="topic-links">
@@ -29,45 +164,12 @@
     <article class="topic" id="hybrid-3d-printing">
       <figure class="topic-media media" style="margin:0"><img loading="lazy" src="assets/img/research/hybrid-3d-printing.jpg" alt="하이브리드 3D 프린팅"></figure>
       <div>
-        <h2>하이브리드 3D 프린팅</h2>
+        <h3>하이브리드 3D 프린팅</h3>
         <p class="en">Hybrid 3D printing technology</p>
         <p>3D 프린팅과 전기방사 기술을 융합한 혁신적인 제조 방식으로, 원하는 모양의 다기능 나노섬유 필터를 만들 수 있습니다. 하나의 제품으로 다양한 감지 및 필터링 기능을 동시에 수행하며, 원하는 형태로 자유롭게 설계 가능합니다.</p>
         <div class="topic-links">
           <a class="chip" href="https://link.springer.com/article/10.1007/s40684-024-00666-0" target="_blank" rel="noopener">IJPEM-GT 2025</a>
         </div>
-      </div>
-    </article>
-
-    <article class="topic" id="robot-automation">
-      <figure class="topic-media media" style="margin:0"><img loading="lazy" src="assets/img/research/robot-automation.jpg" alt="고중량 페이로드 로봇 기구 설계 및 적재 자동화 시스템"></figure>
-      <div>
-        <h2>고중량 페이로드 로봇 기구 설계 및 적재 자동화 시스템</h2>
-        <p class="en">Robot-based process automation</p>
-        <p>자율 주행형 중·대형 매니퓰레이터(MM Manipulator)는 이동 플랫폼 위에서 고하중 작업을 안정적으로 수행하도록 설계된 차세대 로봇 시스템입니다. AI 기반 인지와 경로 계획 기술을 통해 대상 물체를 실시간으로 인식·제어하며, 복잡한 작업 환경에서도 균일한 성능과 높은 정밀도를 유지합니다. 이를 통해 사람의 개입 없이도 자율적으로 동작하며, 산업 현장에서 유연하고 지능적인 자동화를 구현합니다.</p>
-        <div class="topic-links">
-          <a class="chip" href="https://www.youtube.com/watch?v=hMyzzMDLK8o" target="_blank" rel="noopener">▶ Video</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="topic" id="welding-automation">
-      <figure class="topic-media media" style="margin:0"><img loading="lazy" src="assets/img/research/welding-automation.jpg" alt="딥러닝 기반 용접 자동화"></figure>
-      <div>
-        <h2>딥러닝 기반 용접 자동화</h2>
-        <p class="en">Deep learning-based welding automation</p>
-        <p>비지도 학습 기반 이상 영역 및 판별 알고리즘은 라벨 효율적인 비전 시스템 기반 검출 방식입니다. 이상 탐지 모델과 대조 학습, 클러스터링을 결합하여 라벨링 없이 불량 영역에 대한 추론부터 불량 분류까지 수행합니다. 데이터 수집 부담과 라벨링을 위한 자원 소모를 줄이며, 실시간 추론이 가능한 수준으로 현장 적용성이 높습니다.</p>
-        <div class="topic-links">
-          <a class="chip" href="https://link.springer.com/article/10.1007/s00170-025-16762-7" target="_blank" rel="noopener">Int. J. Adv. Manuf. Technol. 2025</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="topic" id="laundry-ai">
-      <figure class="topic-media media" style="margin:0"><img loading="lazy" src="assets/img/research/laundry-ai.jpg" alt="AI 포질 감지 알고리즘 개발"></figure>
-      <div>
-        <h2>AI 포질 감지 알고리즘 개발</h2>
-        <p class="en">AI-based fabric type &amp; load detection</p>
-        <p>세탁기 모터 시계열 데이터를 바탕으로 세탁물의 포량(무게) 및 포질(종류)를 분류하는 알고리즘입니다. 세탁물 거동 분석을 통해 T/L, F/L 각각의 물리적인 특징을 기반으로 학습 특징을 추가하여 모델의 정확도를 높입니다.</p>
       </div>
     </article>
 

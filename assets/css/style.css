@@ -275,3 +275,37 @@ a.area:hover { border-color: var(--accent); box-shadow: var(--shadow); text-deco
 .hl-dots button { width: 9px; height: 9px; padding: 0; border-radius: 50%; border: 0; background: var(--line); cursor: pointer; }
 .hl-dots button.on { background: var(--accent); width: 24px; border-radius: 6px; }
 @media (max-width: 600px) { .highlights { aspect-ratio: 4 / 3; } }
+
+/* ---------- research: multi-media topics, results, groups ---------- */
+.topic h3 { font-size: 1.4rem; margin-bottom: 4px; }
+.topic-media.duo { display: grid; gap: 10px; background: none; border: 0; border-radius: 0; overflow: visible; }
+.topic-media.duo figure { margin: 0; border-radius: 12px; overflow: hidden; background: #fff; border: 1px solid var(--line); }
+.topic-media.duo img, .topic-media.duo video { width: 100%; height: auto; display: block; }
+.topic-media video { width: 100%; display: block; background: #000; }
+.topic.text-only { grid-template-columns: 1fr; }
+.topic.text-only > div { max-width: 820px; }
+.tag { display: inline-block; margin-bottom: 8px; padding: 2px 10px; border-radius: 999px; background: #fff1e6; color: #c2410c; font-size: .75rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.result-list { margin: 0 0 12px; padding: 14px 16px 14px 34px; background: var(--bg-soft); border-radius: 10px; font-size: .93rem; color: var(--ink-2); }
+.result-list li + li { margin-top: 4px; }
+.result-list b { color: var(--accent); }
+.subnav { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 8px; }
+.subnav a { padding: 6px 14px; border: 1px solid var(--line); border-radius: 999px; font-size: .9rem; color: var(--ink-2); }
+.subnav a:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+.group-title { margin: 56px 0 0; padding: 14px 0; border-bottom: 2px solid var(--ink); font-size: 1.15rem; font-weight: 600; color: var(--ink-2); scroll-margin-top: calc(var(--header-h) + 12px); }
+.group-title span { color: var(--accent); font-size: 1.5rem; font-weight: 700; margin-right: 6px; }
+.group-title + .topic { border-top: 0; }
+.topic { scroll-margin-top: calc(var(--header-h) + 12px); }
+
+/* ---------- home: autonomous manufacturing overview ---------- */
+.am-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.am-card { display: block; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; color: inherit; background: #fff; transition: .2s; }
+.am-card:hover { text-decoration: none; box-shadow: var(--shadow); transform: translateY(-2px); border-color: var(--accent); }
+.am-card img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+.am-card div { padding: 18px 20px 20px; }
+.am-card h3 { font-size: 1.2rem; margin-bottom: 2px; }
+.am-card h3 small { font-size: .85rem; color: var(--muted); font-weight: 500; margin-left: 6px; }
+.am-card .lead-line { color: var(--ink-2); font-size: .93rem; margin-bottom: 8px; }
+.am-card p:last-child { margin: 0; font-size: .85rem; color: var(--muted); }
+.am-loop { margin-top: 16px; padding: 12px 18px; border-radius: 10px; background: var(--accent-soft); color: var(--accent); font-size: .93rem; font-weight: 500; text-align: center; }
+@media (max-width: 860px) { .am-grid { grid-template-columns: 1fr; } }
+.topic-media.duo img, .topic-media.duo video { max-height: 380px; object-fit: contain; background: #fff; }
