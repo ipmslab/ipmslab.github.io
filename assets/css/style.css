@@ -262,3 +262,16 @@ a.area:hover { border-color: var(--accent); box-shadow: var(--shadow); text-deco
 .footer-links { display: flex; flex-direction: column; gap: 4px; }
 .footer-links a { color: #d6e0ec; }
 .copy { margin-top: 28px; padding-top: 16px; border-top: 1px solid rgba(255, 255, 255, .08); font-size: .8rem; }
+
+/* ---------- home highlights carousel ---------- */
+.highlights { position: relative; aspect-ratio: 16 / 9; max-height: 620px; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; overflow: hidden; }
+.hl-slide { position: absolute; inset: 0; margin: 0; padding: 16px; display: flex; align-items: center; justify-content: center; opacity: 0; transition: opacity .7s ease; }
+.hl-slide.on { opacity: 1; }
+.hl-slide img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.hl-nav { position: absolute; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); background: rgba(255, 255, 255, .92); font-size: 1.6rem; line-height: 1; cursor: pointer; color: var(--ink); z-index: 2; }
+.hl-nav:hover { background: var(--accent-soft); }
+.hl-prev { left: 12px; } .hl-next { right: 12px; }
+.hl-dots { display: flex; justify-content: center; gap: 8px; margin-top: 14px; }
+.hl-dots button { width: 9px; height: 9px; padding: 0; border-radius: 50%; border: 0; background: var(--line); cursor: pointer; }
+.hl-dots button.on { background: var(--accent); width: 24px; border-radius: 6px; }
+@media (max-width: 600px) { .highlights { aspect-ratio: 4 / 3; } }
