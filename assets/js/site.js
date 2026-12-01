@@ -229,19 +229,32 @@
     });
   }
 
-  /* ---------- Home: research highlights carousel ---------- */
-  var hl = document.getElementById("highlights");
-  if (hl) {
-    var hs = hl.querySelectorAll(".hl-slide"), dots = document.querySelectorAll(".hl-dots button"), hi = 0, timer;
-    function go(n) {
-      hs[hi].classList.remove("on"); if (dots[hi]) dots[hi].classList.remove("on");
-      hi = (n + hs.length) % hs.length;
-      hs[hi].classList.add("on"); if (dots[hi]) dots[hi].classList.add("on");
-      clearInterval(timer); timer = setInterval(function () { go(hi + 1); }, 6000);
-    }
-    hl.querySelector(".hl-prev").onclick = function () { go(hi - 1); };
-    hl.querySelector(".hl-next").onclick = function () { go(hi + 1); };
-    dots.forEach(function (d, i) { d.onclick = function () { go(i); }; });
-    go(0);
+  /* ---------- Home: stats / recent publications / news (데이터 파일에서 자동 생성) ---------- */
+  var statsEl = document.getElementById("home-stats");
+  if (statsEl && window.PUBLICATIONS && window.MEMBERS) {
+    var P2 = window.PUBLICATIONS, M2 = window.MEMBERS;
+    var nIntl = P2.international.reduce(function (s, g) { return s + g.items.length; }, 0);
+    var nNow = M2.graduate.length + M2.undergraduate.length + (M2.researchers || []).length;
+    var nAlum = M2.alumni.phd.length + M2.alumni.ms.length;
+    statsEl.innerHTML = [[nIntl, "국제학술지 논문", "Journal papers"], [P2.patents.length, "국내외 특허", "Patents"],
+      [nNow, "재학생", "Members"], [nAlum, "졸업생", "Alumni"]].map(function (x) {
+      return "<div><dt>" + x[1] + ' <span>' + x[2] + "</span></dt><dd>" + x[0] + "</dd></div>";
+    }).join("");
+  }
+  var hp = document.getElementById("home-pubs");
+  if (hp && window.PUBLICATIONS) {
+    var recent = [];
+    window.PUBLICATIONS.international.forEach(function (g) { g.items.forEach(function (it) { recent.push(it); }); });
+    hp.innerHTML = recent.slice(0, 5).map(function (p) {
+      var title = p.u ? '<a href="' + esc(p.u) + '" target="_blank" rel="noopener">' + esc(p.t) + "</a>" : esc(p.t);
+      return '<li class="pub"><div class="pub-title">' + title + '</div><div class="pub-venue">' + esc(p.j) + "</div></li>";
+    }).join("");
+  }
+  var hn = document.getElementById("home-news");
+  if (hn && window.GALLERY) {
+    hn.innerHTML = window.GALLERY.slice(0, 5).map(function (ev) {
+      return '<a class="news-item" href="gallery.html"><span class="news-thumb media"><img loading="lazy" src="assets/img/gallery/' + ev.dir +
+        '/01.jpg" alt=""></span><span><time>' + esc(ev.date) + "</time><strong>" + esc(ev.title) + "</strong></span></a>";
+    }).join("");
   }
 })();
