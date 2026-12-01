@@ -10,6 +10,7 @@
     ]},
     { label: "Research", key: "research", children: [
       { href: "ai-driven-design.html", label: "AI-driven Design", key: "ai-driven-design" },
+      { href: "robotics.html", label: "Robotics", key: "robotics" },
       { href: "smart-manufacturing.html", label: "Smart Manufacturing", key: "smart-manufacturing" },
       { href: "multi-functional-devices.html", label: "Multi-functional Devices", key: "multi-functional-devices" },
     ]},

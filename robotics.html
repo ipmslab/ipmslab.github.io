@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Robotics | IPMS Lab.</title>
+<link rel="icon" href="assets/img/logo.png">
+<link rel="stylesheet" href="assets/css/style.css?v=20261202b">
+</head>
+<body data-page="robotics" data-title="Robotics" data-eyebrow="Research" data-hero="assets/img/research/quadruped-robot.jpg">
+
+<main>
+  <div class="wrap">
+    <p class="research-intro">We design robots around the task: optimizing robot morphology and control together, and building field-ready robotic systems for manufacturing.<br><span style="font-size:1rem">작업 목표에 맞춰 로봇의 형상과 제어를 함께 설계하고, 생산 현장에 투입할 수 있는 로봇 시스템을 개발합니다.</span></p>
+
+    <article class="topic" id="quadruped-robot">
+      <div class="topic-media duo">
+        <figure class="media"><img loading="lazy" src="assets/img/research/quadruped-robot.jpg" alt="최적 다리 형상으로 제작한 4족 로봇 시제품"></figure>
+        <figure class="media"><img loading="lazy" src="assets/img/research/quadruped-codesign.jpg" alt="다리 형상 탐색과 보행 정책 학습 연계 구조"></figure>
+      </div>
+      <div>
+        <span class="tag">New</span>
+        <h2>4족 로봇 다리·보행 공동 설계</h2>
+        <p class="en">Co-design of leg morphology and locomotion control for quadruped robots</p>
+        <p>작업 목표에 맞춰 4족 로봇의 다리 형상과 보행 제어를 동시에 최적화합니다. 다리 길이에 따라 달라지는 보폭과 관절 동력을 고려해 목표 작업의 수행 성능과 에너지 효율을 함께 평가하며, 다리 형상 탐색과 강화학습 기반 보행 정책 학습을 연계합니다.</p>
+        <ul class="result-list">
+          <li>유사 형상의 보행 정책을 재사용해 보행 학습 반복 수 약 <b>73% 감소</b></li>
+          <li>최적 다리 형상으로 4족 로봇 시제품을 제작하고 계획·실측 발끝 궤적과 관절 토크로 검증</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="topic" id="soft-gripper">
+      <div class="topic-media duo">
+        <figure class="media"><video autoplay muted loop playsinline preload="metadata" poster="assets/video/soft-gripper.jpg" src="assets/video/soft-gripper.mp4" aria-label="공압 소프트 그리퍼 물컵 파지 시연"></video></figure>
+        <figure class="media"><img loading="lazy" src="assets/img/research/soft-gripper-method.jpg" alt="공압 소프트 그리퍼 공기실 설계 절차"></figure>
+      </div>
+      <div>
+        <span class="tag">New</span>
+        <h2>공압 소프트 그리퍼 설계</h2>
+        <p class="en">Design optimization of pneumatic soft grippers</p>
+        <p>B-스플라인 제어점으로 공압 그리퍼 내부 공기실의 곡선 형상을 표현하고, 접촉 해석과 베이지안 최적화를 연계해 손가락 굽힘과 접촉력이 큰 형상을 탐색합니다.</p>
+        <ul class="result-list">
+          <li>30–70 kPa의 5개 압력 조건 모두에서 비교 설계보다 큰 손가락 힘</li>
+          <li>곡선형 공기실 시제품으로 물컵 파지·이송 시연</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="topic" id="heavy-robot">
+      <div class="topic-media duo">
+        <figure class="media"><img loading="lazy" src="assets/img/research/heavy-robot.jpg" alt="제작한 고중량물 이송 로봇 시제품"></figure>
+        <figure class="media"><img loading="lazy" src="assets/img/research/robot-automation.jpg" alt="고중량 페이로드 로봇 기구 설계"></figure>
+      </div>
+      <div>
+        <span class="tag">New</span>
+        <h2>고중량물 이송 로봇</h2>
+        <p class="en">Foldable heavy-payload transfer robot with vision-based picking</p>
+        <p>좁은 공간에 설치·보관할 수 있는 접이식 고하중 이송 로봇입니다. 약 45 kg 하중과 1.5 m 이상의 작업 반경을 목표로 파지·인양·수평 이동 기구를 설계·제작했습니다. 외부 카메라로 물체의 대략적인 위치를 찾고, 그리퍼 카메라로 근거리 위치를 확인해 파지 자세를 보정합니다.</p>
+        <ul class="result-list">
+          <li>위치 인식 → 파지 → 충돌 회피 이송·적재 → 복귀까지 자동화</li>
+          <li>시제품으로 적재와 복귀 동작 시연</li>
+        </ul>
+        <div class="topic-links"><a class="chip" href="https://www.youtube.com/watch?v=hMyzzMDLK8o" target="_blank" rel="noopener">▶ Video</a></div>
+      </div>
+    </article>
+
+    <section style="margin-top:48px">
+      <h2 class="section-title">Videos</h2>
+      <div class="videos">
+        <div class="video"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/hMyzzMDLK8o" title="Heavy-payload robot automation" allowfullscreen></iframe></div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<script src="assets/js/site.js?v=20261202b"></script>
+</body>
+</html>

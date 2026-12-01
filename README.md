@@ -11,7 +11,7 @@
 | 학생 입학/졸업 | `assets/data/members.js` — `graduate`에서 지우고 `alumni`에 추가 |
 | 갤러리 행사 추가 | 사진을 `assets/img/gallery/<폴더>/01.jpg, 02.jpg …`로 넣고 `assets/data/gallery.js` 맨 위에 한 줄 추가 |
 | 교수 이력·수상 | `professor.html` |
-| 연구 내용 | `ai-driven-design.html`, `smart-manufacturing.html`, `multi-functional-devices.html` |
+| 연구 내용 | `ai-driven-design.html`, `robotics.html`, `smart-manufacturing.html`, `multi-functional-devices.html` (분야를 추가하면 `site.js`의 `NAV`와 `index.html`의 Research 카드도 함께 수정) |
 | 메뉴·푸터 | `assets/js/site.js` 상단의 `NAV`와 footer 부분 |
 | 색상·글꼴 | `assets/css/style.css` 상단의 `:root` 변수 |
 
@@ -30,7 +30,7 @@ python3 -m http.server 8000
 
 ```
 index.html  professor.html  members.html  publications.html  teaching.html  gallery.html  contact.html
-ai-driven-design.html  smart-manufacturing.html  multi-functional-devices.html
+ai-driven-design.html  robotics.html  smart-manufacturing.html  multi-functional-devices.html
 assets/
   css/style.css
   js/site.js           # 공통 헤더·메뉴·푸터, 목록 렌더링

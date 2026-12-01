@@ -363,3 +363,18 @@ a.area:hover { border-color: var(--accent); box-shadow: var(--shadow); text-deco
 .pi-card .pi-contact { font-size: .82rem; color: var(--muted); margin: 0; }
 @media (max-width: 860px) { .about-pi { grid-template-columns: 1fr; gap: 24px; } }
 .fd-card img { object-fit: contain; background: #fff; padding: 8px; border-right: 1px solid var(--line); }
+
+/* ---------- home: 4 research areas (메뉴와 동일한 구성) ---------- */
+.ra-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 8px; }
+.ra-card { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: #fff; color: inherit; transition: .2s; }
+.ra-card:hover { text-decoration: none; box-shadow: var(--shadow); transform: translateY(-3px); border-color: var(--accent); }
+.ra-img { display: block; aspect-ratio: 4 / 3; overflow: hidden; background: #fff; border-bottom: 1px solid var(--line); }
+.ra-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s; }
+.ra-card:hover .ra-img img { transform: scale(1.04); }
+.ra-body { display: flex; flex-direction: column; padding: 18px 20px 22px; flex: 1; }
+.ra-num { font-weight: 700; color: var(--accent); font-size: .85rem; margin-bottom: 6px; }
+.ra-card h3 { font-size: 1.15rem; margin: 0; }
+.ra-ko { font-size: .9rem; color: var(--ink-2); margin: 2px 0 10px; }
+.ra-topics { font-size: .84rem; color: var(--muted); line-height: 1.6; }
+@media (max-width: 1000px) { .ra-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 520px) { .ra-grid { grid-template-columns: 1fr; } }
