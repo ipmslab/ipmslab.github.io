@@ -37,3 +37,5 @@ assets/
   data/*.js            # 논문 / 구성원 / 갤러리 데이터
   img/                 # logo, headers, home, people, research, covers, gallery
 ```
+
+> CSS/JS/데이터 파일을 고친 뒤에는 모든 `.html`의 `?v=날짜` 값을 새 날짜로 바꿔 주세요. 그래야 방문자 브라우저가 예전 파일을 쓰지 않습니다.
