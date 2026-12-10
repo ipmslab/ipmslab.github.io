@@ -230,18 +230,7 @@
     });
   }
 
-  /* ---------- Home: stats / recent publications / news (데이터 파일에서 자동 생성) ---------- */
-  var statsEl = document.getElementById("home-stats");
-  if (statsEl && window.PUBLICATIONS && window.MEMBERS) {
-    var P2 = window.PUBLICATIONS, M2 = window.MEMBERS;
-    var nIntl = P2.international.reduce(function (s, g) { return s + g.items.length; }, 0);
-    var nNow = M2.graduate.length + M2.undergraduate.length + (M2.researchers || []).length;
-    var nAlum = M2.alumni.phd.length + M2.alumni.ms.length;
-    statsEl.innerHTML = [[nIntl, "국제학술지 논문", "Journal papers"], [P2.patents.length, "국내외 특허", "Patents"],
-      [nNow, "재학생", "Members"], [nAlum, "졸업생", "Alumni"]].map(function (x) {
-      return "<div><dt>" + x[1] + ' <span>' + x[2] + "</span></dt><dd>" + x[0] + "</dd></div>";
-    }).join("");
-  }
+  /* ---------- Home: recent publications / news (데이터 파일에서 자동 생성) ---------- */
   var hp = document.getElementById("home-pubs");
   if (hp && window.PUBLICATIONS) {
     var recent = [];
