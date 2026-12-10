@@ -318,12 +318,6 @@ a.area:hover { border-color: var(--accent); box-shadow: var(--shadow); text-deco
 .hero-en { font-size: clamp(1rem, 1.8vw, 1.25rem); color: rgba(255, 255, 255, .78); margin-bottom: 22px; font-weight: 500; }
 .hero-tagline { font-size: clamp(1.1rem, 2vw, 1.45rem); font-weight: 600; margin-bottom: 6px; color: #fff; }
 .home-hero .hero-mission { font-size: .98rem; color: rgba(255, 255, 255, .72); max-width: 680px; }
-.hero-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin: 40px 0 0; max-width: 760px; border-top: 1px solid rgba(255, 255, 255, .18); }
-.hero-stats > div { padding: 16px 16px 0 0; }
-.hero-stats dt { font-size: .82rem; color: rgba(255, 255, 255, .7); }
-.hero-stats dt span { display: block; font-size: .7rem; letter-spacing: .06em; text-transform: uppercase; opacity: .7; }
-.hero-stats dd { margin: 4px 0 0; font-size: 2rem; font-weight: 700; line-height: 1; color: #fff; }
-@media (max-width: 600px) { .hero-stats { grid-template-columns: repeat(2, 1fr); } .hero-stats dd { font-size: 1.6rem; } }
 
 .fd-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 20px; }
 .fd-card { display: grid; grid-template-columns: 180px 1fr; gap: 0; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; color: inherit; background: #fff; transition: .2s; }
