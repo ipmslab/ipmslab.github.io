@@ -39,3 +39,9 @@ assets/
 ```
 
 > CSS/JS/데이터 파일을 고친 뒤에는 모든 `.html`의 `?v=날짜` 값을 새 날짜로 바꿔 주세요. 그래야 방문자 브라우저가 예전 파일을 쓰지 않습니다.
+
+## 검색 엔진 (Google)
+
+- `robots.txt`, `sitemap.xml`이 있어 검색 엔진이 사이트를 수집할 수 있습니다.
+- 새 페이지를 추가하면 `sitemap.xml`에 `<url>` 한 줄을 추가하고, 그 페이지 `<head>`에 `description`·`canonical` 태그를 넣어 주세요.
+- [Google Search Console](https://search.google.com/search-console)에 사이트를 등록하고 `https://ipmslab.github.io/sitemap.xml`을 제출하면 검색 노출이 빨라집니다.
