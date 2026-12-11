@@ -12,8 +12,9 @@ window.PUBLICATIONS = {
     { year: "2026", items: [
       { a: "Kyung Hwan Hwang, Jin Yeong Song, Dae Kyu Kwon**, Sang Min Park**",
         t: "Manufacturing process improvement of an Inconel 600 aircraft engine door cam spindle through dedicated Jig design and thermo-mechanical analysis",
-        j: "International Journal of Advanced Manufacturing Technology (2026)",
-        n: "IF = 3.7, Top 32.95% in JCR 2025" },
+        j: "International Journal of Advanced Manufacturing Technology, 145, 1, 651–673 (2026)",
+        n: "IF = 3.7, Top 32.95% in JCR 2025",
+        u: "https://doi.org/10.1007/s00170-026-18357-2" },
     ]},
     { year: "2025", items: [
       { a: "Kyung Hwan Hwang, Daehyun Baek, Hyeong Soon Moon**, Sang Min Park**",
@@ -279,9 +280,15 @@ window.PUBLICATIONS = {
   ],
 
   domestic: [
+    { a: "황경환, 김철민, 이재학, 박상민**, 권대규**",
+      t: "Development of a Dedicated Jig for Index Hole Machining of a Ring Gear for Tank",
+      j: "한국기계가공학회지, 24, 8, 64–72 (2025)" },
+    { a: "황경환, 김철민, 이재학, 박상민**, 권대규**",
+      t: "전차용 링기어의 유한요소해석 기반 설계 및 구현",
+      j: "한국기계가공학회지, 24, 7, 47–53 (2025)" },
     { a: "김도영*, 김백규*, 김형우, 서경덕, 박상민",
       t: "레이저 유도 그래핀 교차 전극 및 폴리이미드 전하저장층을 활용한 고체-액체 마찰전기 소형발전기",
-      j: "한국기계가공학회지, 22, 3, 63–70 (2023)",
+      j: "한국기계가공학회지, 22, 3, 70–77 (2023)",
       u: "http://journal.ksmpe.or.kr/journal/article.php?code=85930" },
     { a: "김백규*, 김만진*, 김도영, 김형우, 서경덕, 이창렬**, 박상민**",
       t: "레이저 유도 그래핀 및 폴리이미드 전하저장층을 활용한 액적 기반 전기 발전기",
