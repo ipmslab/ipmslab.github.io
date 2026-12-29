@@ -28,7 +28,7 @@ window.MEMBERS = {
     { name: "J. H. Jang", position: "M.S. Course", email: "dabutra2@naver.com" },
     { name: "B. Koo", position: "M.S. Course", email: "gb4742@naver.com" },
     { name: "S. Jung", position: "M.S. Course" },
-    { name: "B. Ko", position: "M.S. Course" },
+    { name: "B. W. Ko", position: "M.S. Course" },
   ],
   undergraduate: [
     { name: "J. Jeong", position: "Undergraduate researcher" },
