@@ -184,13 +184,14 @@
   if (memRoot && window.MEMBERS) {
     var M = window.MEMBERS, h = "";
     h += '<section><h2 class="section-title">Graduate Students</h2><div class="member-grid">' + M.graduate.map(memberCard).join("") + "</div></section>";
-    h += '<section><h2 class="section-title">Undergraduate Students</h2><div class="member-grid">' + M.undergraduate.map(memberCard).join("") + "</div></section>";
+    if (M.undergraduate && M.undergraduate.length)
+      h += '<section><h2 class="section-title">Undergraduate Students</h2><div class="member-grid">' + M.undergraduate.map(memberCard).join("") + "</div></section>";
     if (M.researchers && M.researchers.length)
       h += '<section><h2 class="section-title">Researchers</h2><div class="member-grid">' + M.researchers.map(memberCard).join("") + "</div></section>";
     function alum(a) {
       var name = a.link ? '<a href="' + esc(a.link) + '" target="_blank" rel="noopener">' + esc(a.name) + "</a>" : esc(a.name);
       return "<li><div><strong>" + name + "</strong>" + (a.note ? ' <span class="muted">(' + esc(a.note) + ")</span>" : "") +
-        '<span class="alum-now">' + esc(a.now) + '</span></div><p class="muted">' + esc(a.topic) + "</p></li>";
+        (a.now ? '<span class="alum-now">' + esc(a.now) + '</span>' : '') + '</div><p class="muted">' + esc(a.topic) + "</p></li>";
     }
     h += '<section><h2 class="section-title">Alumni</h2><div class="alumni"><div><h3>Doctor of Philosophy</h3><ul class="alum-list">' +
       M.alumni.phd.map(alum).join("") + '</ul></div><div><h3>Master of Science</h3><ul class="alum-list">' + M.alumni.ms.map(alum).join("") + "</ul></div></div></section>";

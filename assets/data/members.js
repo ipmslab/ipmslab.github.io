@@ -7,8 +7,6 @@ window.MEMBERS = {
     { name: "B. Kim", position: "Ph.D. Candidate", email: "bkkim123@outlook.kr",
       interest: "Triboelectric nanogenerator, Robotics design for gripper",
       pubs: ["B. Kim, et al., Small, 2024", "B. Kim, et al., Nano Energy, 2022"] },
-    { name: "A. Meiramov", position: "M.S. Candidate", email: "alikhanmeiramov1007@gmail.com",
-      interest: "Topology optimization" },
     { name: "S. S. Heo", position: "M.S. Course", email: "bf7744@naver.com",
       interest: "Bi-stable structure design and its application to wearable sensors" },
     { name: "T. H. Park", position: "M.S. Course", email: "lunar3963@naver.com",
@@ -23,21 +21,18 @@ window.MEMBERS = {
     { name: "B. Koo", position: "M.S. Course", email: "gb4742@naver.com" },
     { name: "S. Jung", position: "M.S. Course" },
     { name: "B. W. Ko", position: "M.S. Course" },
+    { name: "J. Jeong", position: "Integrated B.Sc-M.S. Course" },
   ],
-  undergraduate: [
-    { name: "J. Jeong", position: "Undergraduate researcher" },
-  ],
+  undergraduate: [],
   researchers: [],
   alumni: {
     phd: [
-      { name: "K. H. Hwang", note: "Co-advised with KITECH", now: "KITECH",
-        topic: "Sensor application & Instrumentation, Signal processing, Automation, Process monitoring & diagnosis" },
       { name: "J. Y. Song", now: "LG Electronics", link: "https://scholar.google.co.kr/citations?user=lzUbTnwAAAAJ&hl=ko",
         topic: "Electrospinning, Hybrid 3D printing, Meta-structure design, Process & Product design for Injection molding & die pressing" },
+      { name: "K. H. Hwang", note: "Co-advised with KITECH", now: "KITECH",
+        topic: "Sensor application & Instrumentation, Signal processing, Automation, Process monitoring & diagnosis" },
     ],
     ms: [
-      { name: "H. K. Lee", now: "Hanwha Ocean", topic: "Graphene-based electrodes" },
-      { name: "K. Ko", now: "SK hynix", topic: "AI-based automation, Image anomaly detection-based generative model" },
       { name: "S. H. Hwang", now: "LG Electronics", topic: "AI-based nanofiber production system, Reinforcement learning-based production system optimization" },
       { name: "M. J. Kim", now: "Samsung SDI", topic: "Hybrid 3D printing, AI-based production system" },
       { name: "J. W. Park", note: "Co-advised with KIMS", now: "한국NSK", topic: "Injection molding" },
@@ -46,6 +41,8 @@ window.MEMBERS = {
       { name: "M. W. Cho", now: "Ph.D. Course in Theoretical and Applied Mechanics, Northwestern University", topic: "Data-driven structure design" },
       { name: "M. J. Kim", note: "Co-advised with KIMS", now: "Ph.D. Course in POSTECH", topic: "AI-driven materials research" },
       { name: "J. G. Park", now: "LG Electronics", topic: "Triboelectric nanogenerator, Meta-structure design" },
+      { name: "H. K. Lee", now: "Hanwha Ocean", topic: "Graphene-based electrodes" },
+      { name: "K. Ko", now: "SK hynix", topic: "AI-based automation, Image anomaly detection-based generative model" },
     ],
   },
 };
