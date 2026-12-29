@@ -130,13 +130,16 @@
       }).join("") + "</div>";
     }
     html += '<div class="pub-toolbar"><input type="search" id="pub-search" placeholder="제목·저자·저널 검색 (Search)" aria-label="논문 검색">' +
-      '<span class="pub-count">International Journal <b>' + total + "</b> · Domestic <b>" + P.domestic.length + "</b> · Patents <b>" + P.patents.length + "</b></span></div>";
+      '<span class="pub-count">International Journal <b>' + total + "</b>" + (P.domestic && P.domestic.length ? " · Domestic <b>" + P.domestic.length + "</b>" : "") + " · Patents <b>" + P.patents.length + "</b></span></div>";
     html += '<p class="muted small">* Co-first authors &nbsp; ** Co-corresponding authors</p>';
     html += '<section class="pub-section"><h2>International Journal</h2>';
     P.international.forEach(function (g) {
       html += '<div class="pub-year"><h3>' + esc(g.year) + '</h3><ol class="pub-list">' + g.items.map(pubItem).join("") + "</ol></div>";
     });
-    html += '</section><section class="pub-section"><h2>Domestic Journal</h2><ol class="pub-list">' + P.domestic.map(pubItem).join("") + "</ol></section>";
+    html += "</section>";
+    if (P.domestic && P.domestic.length) {   // 국내(KCI) 논문은 싣지 않음 — 배열이 비어 있으면 섹션도 숨김
+      html += '<section class="pub-section"><h2>Domestic Journal</h2><ol class="pub-list">' + P.domestic.map(pubItem).join("") + "</ol></section>";
+    }
     html += '<section class="pub-section"><h2>Domestic and International Patents</h2><ol class="pub-list">' + P.patents.map(pubItem).join("") + "</ol></section>";
     pubRoot.innerHTML = html;
 

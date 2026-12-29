@@ -10,6 +10,16 @@
 window.PUBLICATIONS = {
   international: [
     { year: "2026", items: [
+      { a: "Seung Hyun Song, Sang Min Park**, Kyoung Je Cha**",
+        t: "Filling transition and microchannel replication in injection-molded high-flow PFA microfluidic chips",
+        j: "Micromachines, 17, 12, 1378 (2026)",
+        n: "IF = 3.0, Top 39.24% in JCR 2024",
+        u: "https://doi.org/10.3390/mi17121378" },
+      { a: "Su Mi Yang, Jin Woong Park, Min Jik Kim, Woo Seok Yang, Dohyean Kim, Byoung Jun Han, Sang Min Park**, Jeoung Han Kim**, Da Seul Shin**",
+        t: "Direct joining of Cu–Zn alloy/polymer hybrid composites via synergistic mechanical interlocking and triazine-mediated molecular interfacial bonding",
+        j: "Advanced Composites and Hybrid Materials (2026), published online",
+        n: "IF = 21.8, Top 2.94% in JCR 2024",
+        u: "https://doi.org/10.1007/s42114-026-02200-z" },
       { a: "Kyung Hwan Hwang, Jin Yeong Song, Dae Kyu Kwon**, Sang Min Park**",
         t: "Manufacturing process improvement of an Inconel 600 aircraft engine door cam spindle through dedicated Jig design and thermo-mechanical analysis",
         j: "International Journal of Advanced Manufacturing Technology, 145, 1, 651–673 (2026)",
@@ -279,26 +289,8 @@ window.PUBLICATIONS = {
     ]},
   ],
 
-  domestic: [
-    { a: "황경환, 김철민, 이재학, 박상민**, 권대규**",
-      t: "Development of a Dedicated Jig for Index Hole Machining of a Ring Gear for Tank",
-      j: "한국기계가공학회지, 24, 8, 64–72 (2025)" },
-    { a: "황경환, 김철민, 이재학, 박상민**, 권대규**",
-      t: "전차용 링기어의 유한요소해석 기반 설계 및 구현",
-      j: "한국기계가공학회지, 24, 7, 47–53 (2025)" },
-    { a: "김도영*, 김백규*, 김형우, 서경덕, 박상민",
-      t: "레이저 유도 그래핀 교차 전극 및 폴리이미드 전하저장층을 활용한 고체-액체 마찰전기 소형발전기",
-      j: "한국기계가공학회지, 22, 3, 70–77 (2023)",
-      u: "http://journal.ksmpe.or.kr/journal/article.php?code=85930" },
-    { a: "김백규*, 김만진*, 김도영, 김형우, 서경덕, 이창렬**, 박상민**",
-      t: "레이저 유도 그래핀 및 폴리이미드 전하저장층을 활용한 액적 기반 전기 발전기",
-      j: "한국기계가공학회지, 21, 11, 63–70 (2022)",
-      u: "http://journal.ksmpe.or.kr/journal/article.php?code=84844" },
-    { a: "라문우, 박상민, 박성제, 김동성",
-      t: "랩-온-어-디스크를 위한 실시간 영상 조절 및 이미지 획득 시스템",
-      j: "한국정밀공학회지, 30, 11, 1211–1216 (2013)",
-      u: "http://dx.doi.org/10.7736/KSPE.2013.30.11.1211" },
-  ],
+  // 국내(KCI) 논문은 홈페이지에 싣지 않음 (2026-12-29 결정). 비워 두면 Domestic 섹션이 나오지 않습니다.
+  domestic: [],
 
   patents: [
     { a: "이창렬, 박상민, 송진영", t: "외이 임플란트 및 외이 임플란트 제조 방법",
